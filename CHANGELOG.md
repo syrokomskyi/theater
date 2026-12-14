@@ -10,6 +10,12 @@
 - Adds testes.
 - Adds other minor changes.
 
+## Unreleased
+
+- Migrated the flutter example to the official `material_ui` package split.
+- Made fire-and-forget actor handlers explicit with `return null` (31 analyzer warnings).
+- Widened the sdk constraint to Dart 3.
+
 ## 0.1.52
 
 - Updates README.md and README.ru.md.
