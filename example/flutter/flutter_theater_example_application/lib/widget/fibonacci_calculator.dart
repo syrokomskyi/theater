@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_theater_example_application/fibonacci.dart';
 import 'package:get_it/get_it.dart';
 import 'package:theater/theater.dart';
@@ -43,7 +43,7 @@ class _FibonacciCalculatorState extends State<FibonacciCalculator> {
                   child: ElevatedButton(
                       style: ButtonStyle(
                           minimumSize:
-                              MaterialStateProperty.all(const Size(125, 50))),
+                              WidgetStateProperty.all(const Size(125, 50))),
                       onPressed: () async {
                         if (_textEditingController.text.isNotEmpty) {
                           var number = int.parse(_textEditingController.text);

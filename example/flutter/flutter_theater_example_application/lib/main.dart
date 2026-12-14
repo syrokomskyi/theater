@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_theater_example_application/widget/application.dart';
 import 'package:flutter_theater_example_application/injection_container.dart';
 

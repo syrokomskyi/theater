@@ -8,6 +8,7 @@ class TestActor_1 extends UntypedActor {
       if (message == 'ping') {
         return MessageResult(data: 'pong');
       }
+      return null;
     });
   }
 }

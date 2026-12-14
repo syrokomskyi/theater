@@ -14,6 +14,7 @@ class TestActor extends UntypedActor {
         // Send message result
         return MessageResult(data: 'pong');
       }
+      return null;
     });
   }
 }
